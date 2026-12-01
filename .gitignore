@@ -1,0 +1,18 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+out/
+cache/
+broadcast/
+.env
+node_modules/
+# private working notes (earlier research, not part of the submission)
+notes/
+
+# Stylus build output
+stylus/**/target/
+
+# web app secrets / local config
+web/.env.local
+web/node_modules/
+web/.next/
+web/*.tsbuildinfo
+web/.next-build/

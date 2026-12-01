@@ -1,0 +1,29 @@
+{
+  "46630": {
+    "chainId": 46630,
+    "gapGuard": "0x5D3D90d16bA7Ef507859Bb7554e6A272781b49bB",
+    "idleVault": "0x1aE87Eb2133Dd06BD67536CCcD78C071CA0544f2",
+    "markets": {
+      "AMZN": {
+        "boostToken": "0x84da5Da5B61F129f79C07c77B3A109547773F1Dc",
+        "feed": "0xCAae6b97E49c506A9160DC798097a3daa83d87c0",
+        "market": "0xFD6Ff0BDAe852C43F078D9F321939bC894b0F253",
+        "protectedToken": "0x1E7190D5d6EEBCa51214239819a560C4727Dc1F7",
+        "token": "0x5884aD2f920c162CFBbACc88C9C51AA75eC09E02",
+        "tranches": "0x4048cA8D90584B439B343DC09c73846548539395"
+      },
+      "TSLA": {
+        "boostToken": "0xcbDB947A4102f51aA7FAF8bd40Cf735C05f991Dd",
+        "feed": "0x33138fd30e5bB7091370cd0A75454a25F676c097",
+        "market": "0xC1c055ED09962aC72c46883B8659C92f58FdAf65",
+        "protectedToken": "0x6F91CADfA09890765237732E5017DFCD581e7ba8",
+        "token": "0xC9f9c86933092BbbfFF3CCb4b105A4A94bf3Bd4E",
+        "tranches": "0x16F5f5fFDAbBB5ee8d641900ac5c14F8c84d38a0"
+      }
+    },
+    "maturity": 1793304000,
+    "oracle": "0xf9E4eC817db063Cb23cA6C58Ec149b8D7A3803Bc",
+    "usdg": "0x7E955252E15c84f5768B83c41a71F9eba181802F",
+    "usdgFeed": "0x1931a1DEC7e8D5B18ADeE313FE117D2D8aEd9eC8"
+  }
+}
